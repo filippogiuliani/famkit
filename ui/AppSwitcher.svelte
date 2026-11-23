@@ -87,7 +87,8 @@
   .item.current { background: var(--primary-soft); }
   .item img, .generic { border-radius: 7px; flex-shrink: 0; }
   .generic { display: grid; place-items: center; width: 28px; height: 28px; background: var(--primary); color: var(--primary-ink, #fff); font-weight: 650; }
-  .item span { display: flex; flex-direction: column; line-height: 1.2; flex: 1; }
+  /* the name (not the letter shown for an app without an icon, which must stay a square) */
+  .item span:not(.generic) { display: flex; flex-direction: column; line-height: 1.2; flex: 1; }
   .item small { color: var(--ink-3, var(--ink-2)); font-size: 0.8rem; }
   .check { color: var(--primary); flex-shrink: 0; }
 </style>
